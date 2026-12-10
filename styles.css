@@ -113,7 +113,8 @@ body, html {
                 inset 0 1px 0 rgba(255, 255, 255, 0.1);
 }
 
-.greg-image {
+.greg-image,
+.danny-image {
     width: 20%;
     height: auto;
     filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
@@ -600,7 +601,8 @@ body, html {
     }
 
     /* Greg image sizing */
-    .greg-image {
+    .greg-image,
+    .danny-image {
         width: 40%;
         max-width: 200px;
     }
