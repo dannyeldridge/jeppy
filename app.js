@@ -726,7 +726,7 @@
         const wasEliminated = score < 0 && !finalJeopardyAnswered;
         const total = finalScore();
         const isPerfect = correctAnswers === 5 && finalJeopardyAnswered && finalJeopardyAnswered.isCorrect === true;
-        const isZeroAfterFinal = finalJeopardyAnswered && total === 0;
+        const showDanny = wasEliminated || (finalJeopardyAnswered && total === 0);
 
         return `
             <div class="container flex-box-column">
@@ -745,7 +745,7 @@
                         <p>Greg says: "You did it! You won Jeopardy!"</p>
                     </p>
                 ` : ''}
-                ${isZeroAfterFinal ? `
+                ${showDanny ? `
                     <p>
                         <img src="img/danny.jpg" alt="Danny" class="danny-image" />
                         <p>Danny says: "Wow, poor showing. Step it up next time."</p>
